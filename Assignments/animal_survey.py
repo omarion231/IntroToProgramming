@@ -1,0 +1,12 @@
+Q1 = input("What is your favorite animal ")
+Q2 = input("Why is this your favorite animal ")
+Q3 = input("What sound does the animal make ")
+Q4 = input("Where does your animal live ")
+Q5 = input("What is a fun fact about them ")
+Q6 = input("What color are they ")
+Q7 = input("Does your animal have fur ")
+Q8 = input("Is your animal big or small ")
+Q9 = input("Would you pet your animal ")
+Q10 = input("What does your animal like to eat ")
+
+print("your favorite aniamls is " + Q1)
